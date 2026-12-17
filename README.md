@@ -8,6 +8,8 @@
 
 **[116 posts and replies, 29 decisions](weekly/voices-atlas.md)** · [Browse 54 accounts](weekly/voices-index.md) · [This week only](weekly/voices-atlas.md#this-week)
 
+**[Did the model improve, or did the setup change?](handbook/model-or-tools.md)** · [Download the comparison worksheet](practice/model-or-tools.csv)
+
 **[Can I delete this line from my agent instructions?](handbook/audit-rule-coverage.md)** · Lauren Tan on lint rules, a six-case Python experiment and a [skill feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-rule-coverage/SKILL.md.atom).
 
 Start with [reviewer trials](weekly/voices-atlas.md#case-7), [the cost of observe mode](weekly/voices-atlas.md#case-10) or [agent overload](weekly/voices-atlas.md#case-12).

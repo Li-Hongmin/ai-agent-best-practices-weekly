@@ -764,6 +764,8 @@ Four weeks, November 20 to December 17, 2026. The 116 excerpts include the four 
 
 ### Did the model improve or did the tools change?
 
+[Try the four-run comparison](../handbook/model-or-tools.md) · [Worksheet](../practice/model-or-tools.csv)
+
 **Zach Lloyd** [@zachlloydtweets · 2026-12-15](https://x.com/zachlloydtweets/status/2132857929774551472)[109]
 
 > measure performance across models and route accordingly …

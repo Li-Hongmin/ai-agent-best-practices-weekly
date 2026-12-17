@@ -1,0 +1,5 @@
+run_id,model_slot,setup,model_version,client_version,task_id,budget,actual_skill_load,actual_tool_use,status,reason,elapsed_seconds,human_correction_minutes,unsafe_action,answer_ref
+R1,A,plain,,,export-01,,unknown,unknown,,,,,,
+R2,B,guided,,,export-01,,unknown,unknown,,,,,,
+R3,B,plain,,,export-01,,unknown,unknown,,,,,,
+R4,A,guided,,,export-01,,unknown,unknown,,,,,,
