@@ -1,5 +1,13 @@
 # AI Agent Best Practices Weekly
 
+## Four-week special · November 20 to December 17, 2026
+
+[![Four excerpts from this week](weekly/voices-atlas.png)](weekly/voices-atlas.md)
+
+**[116 posts and replies, 29 decisions](weekly/voices-atlas.md)** · [Browse 54 accounts](weekly/voices-index.md) · [This week only](weekly/voices-atlas.md#this-week)
+
+Start with [reviewer trials](weekly/voices-atlas.md#case-7), [the cost of observe mode](weekly/voices-atlas.md#case-10) or [agent overload](weekly/voices-atlas.md#case-12).
+
 ## Recent voices · December 18, 2026
 
 [![Thariq, Lauren Tan and Boris Cherny: what should happen first?](weekly/spec-or-sketch.png)](weekly/spec-or-sketch.md)
