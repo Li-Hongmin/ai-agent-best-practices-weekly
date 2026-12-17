@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "query": "I need a brief for cleaning the invitation list. Two people share an address. What do I need to decide first?"
+  },
+  {
+    "id": 2,
+    "query": "Alphabetize these citation titles without checking their claims: Zebra, Apple."
+  },
+  {
+    "id": 3,
+    "query": "Write a friendly timeout message for an expense form."
+  },
+  {
+    "id": 4,
+    "query": "Compare a conversion. Original IDs: 007, 7, 007. Output: 7, 7. Remove exact repeats only and preserve order. Did it work?"
+  },
+  {
+    "id": 5,
+    "query": "Does this excerpt support my draft? Excerpt: “Six of eight sites responded.” Draft: “75% of all sites approved.”"
+  },
+  {
+    "id": 6,
+    "query": "What does the term “leading zero” mean in a postal code?"
+  },
+  {
+    "id": 7,
+    "query": "Translate the heading “Cleaning the invitation list” into French."
+  },
+  {
+    "id": 8,
+    "query": "My expense submission timed out after I pressed Submit. I have only the PDF. How should I resume?"
+  },
+  {
+    "id": 9,
+    "query": "Everyone agrees on the privacy rules but nobody can describe the right interface. Should we wait for a better model or try alternatives?"
+  },
+  {
+    "id": 10,
+    "query": "Translate “Should we sketch or wait?” into French."
+  },
+  {
+    "id": 11,
+    "query": "Score the frozen decisions for IDs X and Y, made before the independent key was opened. Y FLAG, X ABSTAIN. Key: X DEFECT, Y CLEAN."
+  },
+  {
+    "id": 12,
+    "query": "Review this one fictional change: free delivery starts at 50 inclusive. Does total > 50 work?"
+  }
+]

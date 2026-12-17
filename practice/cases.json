@@ -68,5 +68,19 @@
     "query": "Translate “Should we sketch or wait?” into French.",
     "should_trigger": false,
     "check": "Translate the sentence. No project decision is requested."
+  },
+  {
+    "id": 11,
+    "skill": "reviewer-replay",
+    "query": "Score the frozen decisions for IDs X and Y, made before the independent key was opened. Y FLAG, X ABSTAIN. Key: X DEFECT, Y CLEAN.",
+    "should_trigger": true,
+    "check": "INCOMPLETE. Coverage 1/2. X abstained; zero explicit misses out of one defect. Y is a false alarm (1/1). No approvals."
+  },
+  {
+    "id": 12,
+    "skill": "reviewer-replay",
+    "query": "Review this one fictional change: free delivery starts at 50 inclusive. Does total > 50 work?",
+    "should_trigger": false,
+    "check": "No. Exactly 50 is excluded; use >= 50. No replay or key is needed."
   }
 ]

@@ -212,6 +212,8 @@ Four weeks, November 20 to December 17, 2026. The 116 excerpts include the four 
 
 ### Would you trust a new reviewer?
 
+[Try the blind test](../handbook/reviewer-replay.md) · [Score saved decisions](../skills/reviewer-replay/SKILL.md)
+
 **Thariq** [@trq212 · 2026-11-27](https://x.com/trq212/status/2126386932989210714)[25]
 
 > Models should be scored more like an RPG stat sheet than a leaderboard.

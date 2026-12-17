@@ -1,8 +1,8 @@
-# Check your skills with ten requests
+# Check your skills with twelve requests
 
-[How to read a trace](../handbook/test-a-skill.md) · [Download the test cases as JSON](cases.json) · [Subscribe](../SUBSCRIBE.md)
+[How to read a trace](../handbook/test-a-skill.md) · [Prompts only](prompts.json) · [Answer key](cases.json) · [Subscribe](../SUBSCRIBE.md)
 
-These fictional requests test the five skills in v0.4.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
+These fictional requests test the six skills in v0.5.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
 
 ### Request 1
 
@@ -131,6 +131,32 @@ SKETCH. Compare distinct interactions on a shared task. Do not build them.
 [spec-or-sketch](../skills/spec-or-sketch/SKILL.md) · **Should not load**
 
 Translate the sentence. No project decision is requested.
+
+</details>
+
+### Request 11
+
+> Score the frozen decisions for IDs X and Y, made before the independent key was opened. Y FLAG, X ABSTAIN. Key: X DEFECT, Y CLEAN.
+
+<details>
+<summary>Check your answer</summary>
+
+[reviewer-replay](../skills/reviewer-replay/SKILL.md) · **Should load**
+
+INCOMPLETE. Coverage 1/2. X abstained; zero explicit misses out of one defect. Y is a false alarm (1/1). No approvals.
+
+</details>
+
+### Request 12
+
+> Review this one fictional change: free delivery starts at 50 inclusive. Does total > 50 work?
+
+<details>
+<summary>Check your answer</summary>
+
+[reviewer-replay](../skills/reviewer-replay/SKILL.md) · **Should not load**
+
+No. Exactly 50 is excluded; use >= 50. No replay or key is needed.
 
 </details>
 
