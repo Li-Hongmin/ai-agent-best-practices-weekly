@@ -4,6 +4,7 @@ A practical handbook for anyone who asks an AI agent to do work on their behalf.
 
 ## What happened?
 
+- [I installed a skill. How do I know it worked?](handbook/test-a-skill.md)
 - [The agent timed out. Should I try again?](handbook/resume-work.md)
 - [Why does the agent keep asking questions?](handbook/brief-task.md)
 - [The row count looks right. Could data still be missing?](handbook/check-file-transform.md)

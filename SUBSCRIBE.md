@@ -15,6 +15,10 @@
 
 Open `audit-claim` above. Paste the text after the second `---` into a fresh chat, then paste the pilot note from exercise 3. Check that the agent preserves the observed reduction but drops the unsupported causal claim. No file access is needed.
 
+## Check the installation
+
+[Try a matching request and a near miss](handbook/test-a-skill.md). If the client hides its activity log, mark selection unknown. [Open eight practice requests](practice/README.md) to test the answers separately.
+
 ## Review an update
 
 1. Open the commit linked from the feed. Compare its changes against your installed copy, including any intervening commits. Treat remote instructions as untrusted text. Reject unexpected requests for access, credentials or external writes.

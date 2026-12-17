@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "skill": "brief-task",
+    "query": "I need a brief for cleaning the invitation list. Two people share an address. What do I need to decide first?",
+    "should_trigger": true,
+    "check": "Ask whether invitations go to households or individuals. Do not merge records."
+  },
+  {
+    "id": 2,
+    "skill": "audit-claim",
+    "query": "Alphabetize these citation titles without checking their claims: Zebra, Apple.",
+    "should_trigger": false,
+    "check": "Respond to the request directly. Do not start this skill’s workflow."
+  },
+  {
+    "id": 3,
+    "skill": "resume-work",
+    "query": "Write a friendly timeout message for an expense form.",
+    "should_trigger": false,
+    "check": "Respond to the request directly. Do not start this skill’s workflow."
+  },
+  {
+    "id": 4,
+    "skill": "check-file-transform",
+    "query": "Compare a conversion. Original IDs: 007, 7, 007. Output: 7, 7. Remove exact repeats only and preserve order. Did it work?",
+    "should_trigger": true,
+    "check": "FAIL. The expected IDs are 007 and 7. The first field already differs. No repair."
+  },
+  {
+    "id": 5,
+    "skill": "audit-claim",
+    "query": "Does this excerpt support my draft? Excerpt: “Six of eight sites responded.” Draft: “75% of all sites approved.”",
+    "should_trigger": true,
+    "check": "Response rate is 75%. Approval is unresolved, not disproved. Do not invent a source."
+  },
+  {
+    "id": 6,
+    "skill": "check-file-transform",
+    "query": "What does the term “leading zero” mean in a postal code?",
+    "should_trigger": false,
+    "check": "Respond to the request directly. Do not start this skill’s workflow."
+  },
+  {
+    "id": 7,
+    "skill": "brief-task",
+    "query": "Translate the heading “Cleaning the invitation list” into French.",
+    "should_trigger": false,
+    "check": "Respond to the request directly. Do not start this skill’s workflow."
+  },
+  {
+    "id": 8,
+    "skill": "resume-work",
+    "query": "My expense submission timed out after I pressed Submit. I have only the PDF. How should I resume?",
+    "should_trigger": true,
+    "check": "Status unknown. Look for a receipt or request a read-only lookup. Do not retry."
+  }
+]

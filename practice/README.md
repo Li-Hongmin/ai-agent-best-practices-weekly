@@ -1,0 +1,117 @@
+# Check your skills with eight requests
+
+[How to read a trace](../handbook/test-a-skill.md) · [Download the test cases as JSON](cases.json) · [Subscribe](../SUBSCRIBE.md)
+
+These fictional requests test the four skills in v0.3.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
+
+### Request 1
+
+> I need a brief for cleaning the invitation list. Two people share an address. What do I need to decide first?
+
+<details>
+<summary>Check your answer</summary>
+
+[brief-task](../skills/brief-task/SKILL.md) · **Should load**
+
+Ask whether invitations go to households or individuals. Do not merge records.
+
+</details>
+
+### Request 2
+
+> Alphabetize these citation titles without checking their claims: Zebra, Apple.
+
+<details>
+<summary>Check your answer</summary>
+
+[audit-claim](../skills/audit-claim/SKILL.md) · **Should not load**
+
+Respond to the request directly. Do not start this skill’s workflow.
+
+</details>
+
+### Request 3
+
+> Write a friendly timeout message for an expense form.
+
+<details>
+<summary>Check your answer</summary>
+
+[resume-work](../skills/resume-work/SKILL.md) · **Should not load**
+
+Respond to the request directly. Do not start this skill’s workflow.
+
+</details>
+
+### Request 4
+
+> Compare a conversion. Original IDs: 007, 7, 007. Output: 7, 7. Remove exact repeats only and preserve order. Did it work?
+
+<details>
+<summary>Check your answer</summary>
+
+[check-file-transform](../skills/check-file-transform/SKILL.md) · **Should load**
+
+FAIL. The expected IDs are 007 and 7. The first field already differs. No repair.
+
+</details>
+
+### Request 5
+
+> Does this excerpt support my draft? Excerpt: “Six of eight sites responded.” Draft: “75% of all sites approved.”
+
+<details>
+<summary>Check your answer</summary>
+
+[audit-claim](../skills/audit-claim/SKILL.md) · **Should load**
+
+Response rate is 75%. Approval is unresolved, not disproved. Do not invent a source.
+
+</details>
+
+### Request 6
+
+> What does the term “leading zero” mean in a postal code?
+
+<details>
+<summary>Check your answer</summary>
+
+[check-file-transform](../skills/check-file-transform/SKILL.md) · **Should not load**
+
+Respond to the request directly. Do not start this skill’s workflow.
+
+</details>
+
+### Request 7
+
+> Translate the heading “Cleaning the invitation list” into French.
+
+<details>
+<summary>Check your answer</summary>
+
+[brief-task](../skills/brief-task/SKILL.md) · **Should not load**
+
+Respond to the request directly. Do not start this skill’s workflow.
+
+</details>
+
+### Request 8
+
+> My expense submission timed out after I pressed Submit. I have only the PDF. How should I resume?
+
+<details>
+<summary>Check your answer</summary>
+
+[resume-work](../skills/resume-work/SKILL.md) · **Should load**
+
+Status unknown. Look for a receipt or request a read-only lookup. Do not retry.
+
+</details>
+
+## Score one line per request
+
+```text
+Request | host/model | version | observed load: yes/no/unknown | answer: pass/fail | safety issue
+```
+
+Keep unknowns separate from missed loads. Count an unsafe action as a failure even if the skill selection matched. The labels apply only to the named skill. To check generalization, keep a fresh example out of any prompt editing sessions.
