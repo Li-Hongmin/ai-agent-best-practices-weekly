@@ -1,8 +1,20 @@
 # AI Agent Best Practices Weekly
 
-A practical handbook for anyone who asks an AI agent to do work on their behalf. Start with the question closest to yours. You can use every entry without installing anything.
+What changed at the frontier of agent practice, what the evidence supports, and how to test it yourself.
 
-## What happened?
+## Frontier · December 18, 2026
+
+**[Who reviewed what? Evidence in an agent swarm](frontier/verification.md)**
+
+A lead reruns a reviewer’s failing command. Same commit, clean working tree, opposite result. Reproduce it locally, then explore three decisions:
+
+- When does a swarm need a planner, and when can you remove a checkpoint?
+- What can Lauren Tan’s Lean proof artifacts tell a second reviewer?
+- How should an unattended worker report missing evidence or a blocked decision?
+
+[Weekly archive](weekly/2026-W51.md) · [Skill subscriptions](SUBSCRIBE.md)
+
+## Essentials · Look up a problem
 
 - [I installed a skill. How do I know it worked?](handbook/test-a-skill.md)
 - [The agent timed out. Should I try again?](handbook/resume-work.md)
