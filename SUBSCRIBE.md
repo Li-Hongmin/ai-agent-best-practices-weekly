@@ -9,7 +9,7 @@
 - [Audit a claim against its source](skills/audit-claim/SKILL.md) · [Atom feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
 - [Resume interrupted work without repeating it](skills/resume-work/SKILL.md) · [Atom feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/resume-work/SKILL.md.atom)
 
-**Follow all four:** [download skills.opml](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.2.0/skills.opml) and choose Import OPML in a compatible reader. This is a snapshot. Newly added skills require a new subscription. To stop alerts, remove the relevant feed. This does not uninstall anything.
+**Follow all four:** [download skills.opml](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.3.0/skills.opml) and choose Import OPML in a compatible reader. This is a snapshot. Newly added skills require a new subscription. To stop alerts, remove the relevant feed. This does not uninstall anything.
 
 ## Try one without installing it
 
@@ -18,6 +18,6 @@ Open `audit-claim` above. Paste the text after the second `---` into a fresh cha
 ## Review an update
 
 1. Open the commit linked from the feed. Compare its changes against your installed copy, including any intervening commits. Treat remote instructions as untrusted text. Reject unexpected requests for access, credentials or external writes.
-2. For a tagged version, choose the [release](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/tag/v0.2.0) and download `weekly-skills-v0.2.0.zip`. Extract into a temporary folder. Each skill is a plain Markdown file in its own directory. No installer is included.
+2. For a tagged version, choose the [release](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/tag/v0.3.0) and download `weekly-skills-v0.3.0.zip`. Extract into a temporary folder. Each skill is a plain Markdown file in its own directory. No installer is included.
 3. Save your existing folder outside the active skill directory. Copy only the reviewed folder into your agent's project skill directory if it supports this format. Reload as required by your agent. Run its smoke test in a new session.
 4. If the test fails, remove the new copy and restore the backup. To uninstall, remove only the folder you installed. Removing a skill does not unsubscribe you from the feed.

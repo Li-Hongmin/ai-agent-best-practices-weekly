@@ -1,40 +1,28 @@
 # AI Agent Best Practices Weekly
 
-A living field guide for people who delegate work to AI agents and still have to answer for the result.
+A practical handbook for anyone who asks an AI agent to do work on their behalf. Start with the question closest to yours. You can use every entry without installing anything.
 
-**[Read the field guide](GUIDE.md)** · **[Subscribe by skill](SUBSCRIBE.md)**
+## What happened?
 
-**Start here:** [Try the three-row test](weekly/2026-W51.md) · [Get the review skill](skills/check-file-transform/SKILL.md) · [Subscribe to releases](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom)
+- [The agent timed out. Should I try again?](handbook/resume-work.md)
+- [Why does the agent keep asking questions?](handbook/brief-task.md)
+- [The row count looks right. Could data still be missing?](handbook/check-file-transform.md)
+- [The answer has a citation. Can I rely on it?](handbook/audit-claim.md)
 
-## Choose a task
+**If you’re about to repeat a payment, message or submission:** check the receiving system first. A missing reply does not mean the first attempt failed.
 
-- [Turn a vague request into a testable brief](skills/brief-task/SKILL.md)
-- [Check a file transformation](skills/check-file-transform/SKILL.md)
-- [Audit a claim against its source](skills/audit-claim/SKILL.md)
-- [Resume interrupted work without repeating it](skills/resume-work/SKILL.md)
+## Learn by doing
 
-## What to try today
+[Four exercises with answers](GUIDE.md) · [Weekly field notes](weekly/2026-W51.md)
 
-Before you delegate a file conversion, write down one pair of records that must stay distinct. Give the agent a read-only copy and a separate output folder. Check the result against your example before you use it.
+The handbook gives current advice. The weekly notes explain what prompted it, with links to practitioners’ original work. The examples are fictional.
 
-Copy this into a fresh review session:
+## For agents
 
-> Compare the original sample and the proposed output without changing either. State which rows the rule allows you to drop. Show the first unexpected change, or say exactly what you checked. If the rule is ambiguous, give me one example where the choice matters.
+[Short protocols](skills/) · [Subscribe by skill](SUBSCRIBE.md) · [Download all four](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.3.0/weekly-skills-v0.3.0.zip)
 
-**Why a fresh review?** You want the reviewer to derive the expected result from the task, without seeing the first agent’s explanation. Keep the reviewer's access read-only.
-
-## Weekly editions
-
-- [2026-W51 · What does “don’t touch the original” actually protect?](weekly/2026-W51.md) — Simon Willison, Lauren Tan (@poteto) and Mitchell Hashimoto. Includes sample data, expected output and a prompt comparison you can run yourself.
-
-## Subscribe to the skills
-
-[Import all four feeds or follow one skill](SUBSCRIBE.md). For tagged editions, choose **Watch → Custom → Releases** on GitHub or add the [release feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) to your feed reader. Each release lists the skills that changed. Notifications never change your agent's configuration.
-
-1. Open [check-file-transform](skills/check-file-transform/SKILL.md). To try it without installing anything, paste the instructions below the metadata into a new chat with the fictional example from Issue 01.
-2. If your agent supports `SKILL.md`, copy the reviewed `check-file-transform` folder into its project skills directory. Keep your previous version outside that directory.
-3. On a new release, compare the instructions with your copy. Repeat the smoke test before replacing it. To roll back, restore the previous folder. Unwatch releases to stop notifications.
+Each protocol specifies inputs, decision rules, when to stop and what to return. Subscriptions notify you of changes without installing them.
 
 ## How we revise the book
 
-Each issue separates what practitioners published from our interpretation and experiments. We keep dated issues intact and update the advice on this page as evidence changes. [Report a counterexample](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/issues/new) with a synthetic input, expected result, actual result and tool version. Please leave out private data.
+Each issue separates what practitioners published from our interpretation and experiments. We keep dated issues intact and update the advice in the handbook as evidence changes. [Report a counterexample](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/issues/new) with a synthetic input, expected result, actual result and tool version. Please leave out private data.
