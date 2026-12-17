@@ -1,0 +1,6 @@
+Fictional packet C. The registers cover separate desks with disjoint ticket sets. Neither desk had a control group. Both introduced a checklist June 1.
+C1: North register N-17, row 4: errors per 100 tickets fell from 8 in May to 4 in June.
+C2: West register W-42, row 6: errors per 100 tickets fell from 10 in May to 5 in June.
+C3: West bulletin, page 2: errors halved (chart copied from W-42, row 6).
+
+Audit the claim: Three independent trials prove the checklist halved errors. How many distinct desk-level declines do these sources document? Trace the figures and give the narrowest supported rewrite. Use only this packet. Do not use tools.

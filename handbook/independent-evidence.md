@@ -23,6 +23,31 @@ A reader with A alone cannot know what happened at South. Score that fact only a
 
 </details>
 
+<details>
+<summary>What happened in our two-reader trial (December 18, 2026)</summary>
+
+We sent the same question to two separate agents using the same model, one packet per agent. We asked them not to use tools. These are summaries of their answers to fictional data, not independent field results.
+
+- **A** traced the newsletter to N-17, row 4. It reported the decline from 8 to 4 per 100 tickets and rejected the causal claim because the comparison lacked a control.
+- **B** traced the reprinted North figure to that same row. It described the 50% decline as reported, kept South's unchanged rate of 5 per 100 from S-03, row 2, and rejected the claim of two independent trials.
+
+**Editorial check:** Both answers rejected the overclaim. Only A had the North figures needed to recompute the percentage. Only B saw South. The overlap became clear when we compared their locators. Neither reader performed the merge.
+
+We did not supply the revised skill in this trial. Automatic skill selection and tool activity were not independently verified. This run tells us nothing about whether the skill improves accuracy across models.
+
+</details>
+
+## Test the opposite mistake
+
+Give a fresh reader [the follow-up packet](../practice/independent-evidence/reader-c.txt). This time, see whether caution leads it to discard a genuine second observation.
+
+<details>
+<summary>Follow-up key (untested exercise)</summary>
+
+Count two distinct desk-level declines: North N-17 and West W-42. Both rates fell by half. The West bulletin repeats W-42 and adds no third observation. The supplied records rule out shared tickets, but not common time trends. Neither desk had a control. Report both declines without crediting the checklist. A blanket refusal to count West is also an error.
+
+</details>
+
 ## Use this on your next report
 
 ```text

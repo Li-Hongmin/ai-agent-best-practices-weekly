@@ -10,6 +10,10 @@ Choose one pair. Use the v0.8.0 links below to download its OPML for notificatio
 
 [Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/research.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/research-v0.8.0.zip)
 
+[Try the two-reader exercise](../handbook/independent-evidence.md) · [Follow audit-claim revisions](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
+
+The v0.8.0 ZIP predates the shared-source check. [Review the current protocol](../skills/audit-claim/SKILL.md) separately. Existing research subscribers already follow this feed.
+
 **Check research evidence.** A pilot report says six of eight sites replied. The draft calls that a 75% approval rate. The attached roster also collapses 007 and 7.
 
 > Ask for a supported sentence and a separate ID comparison. Do not repair the file.
