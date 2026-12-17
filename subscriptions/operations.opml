@@ -1,0 +1,9 @@
+<opml version="2.0">
+  <head>
+    <title>AI Agent Best Practices Weekly: operations</title>
+  </head>
+  <body>
+    <outline text="resume-work" title="resume-work" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/resume-work/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/resume-work/SKILL.md" />
+    <outline text="check-context-drift" title="check-context-drift" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/check-context-drift/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/check-context-drift/SKILL.md" />
+  </body>
+</opml>

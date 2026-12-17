@@ -2,6 +2,8 @@
 
 [Home](README.md) · [Practice exercises](GUIDE.md)
 
+**For a pair of skills**, [choose a task](subscriptions/README.md). Each pair includes two feeds and four practice requests.
+
 **For published editions**, use [GitHub Releases](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases) or paste [this feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) into an Atom reader. **For individual skills**, copy one feed address below. These feeds follow edits on `main`, including edits before the next release. They notify you; they never install files.
 
 - [Audit a replacement for a prompt rule](skills/audit-rule-coverage/SKILL.md) · [Exercise](handbook/audit-rule-coverage.md) · [Atom feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-rule-coverage/SKILL.md.atom)

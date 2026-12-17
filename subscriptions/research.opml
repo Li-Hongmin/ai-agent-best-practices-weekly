@@ -1,0 +1,9 @@
+<opml version="2.0">
+  <head>
+    <title>AI Agent Best Practices Weekly: research</title>
+  </head>
+  <body>
+    <outline text="audit-claim" title="audit-claim" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/audit-claim/SKILL.md" />
+    <outline text="check-file-transform" title="check-file-transform" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/check-file-transform/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/check-file-transform/SKILL.md" />
+  </body>
+</opml>

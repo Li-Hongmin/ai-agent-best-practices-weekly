@@ -1,5 +1,7 @@
 # AI Agent Best Practices Weekly
 
+[Choose a two-skill pack](subscriptions/README.md) · Research, engineering, operations or planning. Try the exercises before installing anything.
+
 ## Four-week special · November 20 to December 17, 2026
 
 [![Four excerpts from this week](weekly/voices-atlas.png)](weekly/voices-atlas.md)

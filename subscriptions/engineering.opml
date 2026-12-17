@@ -1,0 +1,9 @@
+<opml version="2.0">
+  <head>
+    <title>AI Agent Best Practices Weekly: engineering</title>
+  </head>
+  <body>
+    <outline text="reviewer-replay" title="reviewer-replay" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/reviewer-replay/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/reviewer-replay/SKILL.md" />
+    <outline text="audit-rule-coverage" title="audit-rule-coverage" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-rule-coverage/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/audit-rule-coverage/SKILL.md" />
+  </body>
+</opml>
