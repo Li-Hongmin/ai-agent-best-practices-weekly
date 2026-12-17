@@ -10,6 +10,8 @@ Start with [reviewer trials](weekly/voices-atlas.md#case-7), [the cost of observ
 
 **[Try a blind reviewer trial](handbook/reviewer-replay.md)** · Four fictional changes, a hidden answer key and a [single-skill feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/reviewer-replay/SKILL.md.atom). No repository access needed.
 
+**[Should I split this agent into two?](handbook/check-context-drift.md)** · Try the three-message switchback test before changing your setup. [Skill feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/check-context-drift/SKILL.md.atom)
+
 ## Recent voices · December 18, 2026
 
 [![Thariq, Lauren Tan and Boris Cherny: what should happen first?](weekly/spec-or-sketch.png)](weekly/spec-or-sketch.md)

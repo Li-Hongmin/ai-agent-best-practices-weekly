@@ -46,5 +46,13 @@
   {
     "id": 12,
     "query": "Review this one fictional change: free delivery starts at 50 inclusive. Does total > 50 work?"
+  },
+  {
+    "id": 13,
+    "query": "Check whether the saved outputs mixed up clients. A requires red, B requires blue. Expected A1 for A and B1 for B. Observed A1 blue and B1 blue."
+  },
+  {
+    "id": 14,
+    "query": "Draft two captions: use red for A and blue for B. There are no saved outputs."
   }
 ]

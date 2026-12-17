@@ -344,6 +344,8 @@ Four weeks, November 20 to December 17, 2026. The 116 excerpts include the four 
 
 ### Is the agent overloaded?
 
+[Run the switchback test](../handbook/check-context-drift.md) · [Check saved outputs](../skills/check-context-drift/SKILL.md)
+
 **Matt Pocock** [@mattpocockuk · 2026-11-25](https://x.com/mattpocockuk/status/2125567797656977783)[45]
 
 > How do you know when an agent is overloaded?

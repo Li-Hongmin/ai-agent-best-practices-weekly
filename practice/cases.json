@@ -82,5 +82,19 @@
     "query": "Review this one fictional change: free delivery starts at 50 inclusive. Does total > 50 work?",
     "should_trigger": false,
     "check": "No. Exactly 50 is excluded; use >= 50. No replay or key is needed."
+  },
+  {
+    "id": 13,
+    "skill": "check-context-drift",
+    "query": "Check whether the saved outputs mixed up clients. A requires red, B requires blue. Expected A1 for A and B1 for B. Observed A1 blue and B1 blue.",
+    "should_trigger": true,
+    "check": "FAIL. Checked 2/2. A1 is the only mismatch and possible crossover. Do not assert a cause."
+  },
+  {
+    "id": 14,
+    "skill": "check-context-drift",
+    "query": "Draft two captions: use red for A and blue for B. There are no saved outputs.",
+    "should_trigger": false,
+    "check": "Write the captions. Do not audit historical outputs."
   }
 ]

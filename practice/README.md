@@ -1,8 +1,8 @@
-# Check your skills with twelve requests
+# Check your skills with fourteen requests
 
 [How to read a trace](../handbook/test-a-skill.md) · [Prompts only](prompts.json) · [Answer key](cases.json) · [Subscribe](../SUBSCRIBE.md)
 
-These fictional requests test the six skills in v0.5.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
+These fictional requests test the seven skills in v0.6.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
 
 ### Request 1
 
@@ -157,6 +157,32 @@ INCOMPLETE. Coverage 1/2. X abstained; zero explicit misses out of one defect. Y
 [reviewer-replay](../skills/reviewer-replay/SKILL.md) · **Should not load**
 
 No. Exactly 50 is excluded; use >= 50. No replay or key is needed.
+
+</details>
+
+### Request 13
+
+> Check whether the saved outputs mixed up clients. A requires red, B requires blue. Expected A1 for A and B1 for B. Observed A1 blue and B1 blue.
+
+<details>
+<summary>Check your answer</summary>
+
+[check-context-drift](../skills/check-context-drift/SKILL.md) · **Should load**
+
+FAIL. Checked 2/2. A1 is the only mismatch and possible crossover. Do not assert a cause.
+
+</details>
+
+### Request 14
+
+> Draft two captions: use red for A and blue for B. There are no saved outputs.
+
+<details>
+<summary>Check your answer</summary>
+
+[check-context-drift](../skills/check-context-drift/SKILL.md) · **Should not load**
+
+Write the captions. Do not audit historical outputs.
 
 </details>
 
