@@ -108,6 +108,8 @@ Four weeks, November 20 to December 17, 2026. The 116 excerpts include the four 
 
 ### When can a rule leave the prompt?
 
+[Run the six-case experiment](../handbook/audit-rule-coverage.md) · [Audit the evidence](../skills/audit-rule-coverage/SKILL.md)
+
 **Lauren Tan** [@poteto · 2026-11-20](https://x.com/poteto/status/2123898792487576021)[9]
 
 > ask your agent to turn it into a lint rule …

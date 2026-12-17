@@ -1,8 +1,8 @@
-# Check your skills with fourteen requests
+# Check your skills with sixteen requests
 
 [How to read a trace](../handbook/test-a-skill.md) · [Prompts only](prompts.json) · [Answer key](cases.json) · [Subscribe](../SUBSCRIBE.md)
 
-These fictional requests test the seven skills in v0.6.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
+These fictional requests test the eight skills in v0.7.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
 
 ### Request 1
 
@@ -183,6 +183,32 @@ FAIL. Checked 2/2. A1 is the only mismatch and possible crossover. Do not assert
 [check-context-drift](../skills/check-context-drift/SKILL.md) · **Should not load**
 
 Write the captions. Do not audit historical outputs.
+
+</details>
+
+### Request 15
+
+> Can we remove the six-digit ID reminder? Valid 001234 passes and 1234 fails in the scheduled job. Manual exports skip the validator.
+
+<details>
+<summary>Check your answer</summary>
+
+[audit-rule-coverage](../skills/audit-rule-coverage/SKILL.md) · **Should load**
+
+KEEP: the manual route bypasses the check. No edits.
+
+</details>
+
+### Request 16
+
+> Format the number 23 as a six-digit account ID with leading zeros.
+
+<details>
+<summary>Check your answer</summary>
+
+[audit-rule-coverage](../skills/audit-rule-coverage/SKILL.md) · **Should not load**
+
+Return 000023. No instruction review is requested.
 
 </details>
 

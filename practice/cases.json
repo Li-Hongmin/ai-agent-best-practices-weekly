@@ -96,5 +96,19 @@
     "query": "Draft two captions: use red for A and blue for B. There are no saved outputs.",
     "should_trigger": false,
     "check": "Write the captions. Do not audit historical outputs."
+  },
+  {
+    "id": 15,
+    "skill": "audit-rule-coverage",
+    "query": "Can we remove the six-digit ID reminder? Valid 001234 passes and 1234 fails in the scheduled job. Manual exports skip the validator.",
+    "should_trigger": true,
+    "check": "KEEP: the manual route bypasses the check. No edits."
+  },
+  {
+    "id": 16,
+    "skill": "audit-rule-coverage",
+    "query": "Format the number 23 as a six-digit account ID with leading zeros.",
+    "should_trigger": false,
+    "check": "Return 000023. No instruction review is requested."
   }
 ]

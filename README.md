@@ -6,6 +6,8 @@
 
 **[116 posts and replies, 29 decisions](weekly/voices-atlas.md)** · [Browse 54 accounts](weekly/voices-index.md) · [This week only](weekly/voices-atlas.md#this-week)
 
+**[Can I delete this line from my agent instructions?](handbook/audit-rule-coverage.md)** · Lauren Tan on lint rules, a six-case Python experiment and a [skill feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-rule-coverage/SKILL.md.atom).
+
 Start with [reviewer trials](weekly/voices-atlas.md#case-7), [the cost of observe mode](weekly/voices-atlas.md#case-10) or [agent overload](weekly/voices-atlas.md#case-12).
 
 **[Try a blind reviewer trial](handbook/reviewer-replay.md)** · Four fictional changes, a hidden answer key and a [single-skill feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/reviewer-replay/SKILL.md.atom). No repository access needed.

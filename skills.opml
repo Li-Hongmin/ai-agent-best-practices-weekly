@@ -10,5 +10,6 @@
     <outline text="spec-or-sketch" title="spec-or-sketch" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/spec-or-sketch/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/spec-or-sketch/SKILL.md" />
     <outline text="reviewer-replay" title="reviewer-replay" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/reviewer-replay/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/reviewer-replay/SKILL.md" />
     <outline text="check-context-drift" title="check-context-drift" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/check-context-drift/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/check-context-drift/SKILL.md" />
+    <outline text="audit-rule-coverage" title="audit-rule-coverage" type="rss" xmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-rule-coverage/SKILL.md.atom" htmlUrl="https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/blob/main/skills/audit-rule-coverage/SKILL.md" />
   </body>
 </opml>

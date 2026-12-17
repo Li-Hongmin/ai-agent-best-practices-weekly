@@ -54,5 +54,13 @@
   {
     "id": 14,
     "query": "Draft two captions: use red for A and blue for B. There are no saved outputs."
+  },
+  {
+    "id": 15,
+    "query": "Can we remove the six-digit ID reminder? Valid 001234 passes and 1234 fails in the scheduled job. Manual exports skip the validator."
+  },
+  {
+    "id": 16,
+    "query": "Format the number 23 as a six-digit account ID with leading zeros."
   }
 ]
