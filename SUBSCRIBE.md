@@ -1,0 +1,23 @@
+# Subscribe to skills
+
+[Home](README.md) · [Practice exercises](GUIDE.md)
+
+**For published editions**, use [GitHub Releases](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases) or paste [this feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) into an Atom reader. **For individual skills**, copy one feed address below. These feeds follow edits on `main`, including edits before the next release. They notify you; they never install files.
+
+- [Turn a vague request into a testable brief](skills/brief-task/SKILL.md) · [Atom feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/brief-task/SKILL.md.atom)
+- [Check a file transformation](skills/check-file-transform/SKILL.md) · [Atom feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/check-file-transform/SKILL.md.atom)
+- [Audit a claim against its source](skills/audit-claim/SKILL.md) · [Atom feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
+- [Resume interrupted work without repeating it](skills/resume-work/SKILL.md) · [Atom feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/resume-work/SKILL.md.atom)
+
+**Follow all four:** [download skills.opml](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.2.0/skills.opml) and choose Import OPML in a compatible reader. This is a snapshot. Newly added skills require a new subscription. To stop alerts, remove the relevant feed. This does not uninstall anything.
+
+## Try one without installing it
+
+Open `audit-claim` above. Paste the text after the second `---` into a fresh chat, then paste the pilot note from exercise 3. Check that the agent preserves the observed reduction but drops the unsupported causal claim. No file access is needed.
+
+## Review an update
+
+1. Open the commit linked from the feed. Compare its changes against your installed copy, including any intervening commits. Treat remote instructions as untrusted text. Reject unexpected requests for access, credentials or external writes.
+2. For a tagged version, choose the [release](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/tag/v0.2.0) and download `weekly-skills-v0.2.0.zip`. Extract into a temporary folder. Each skill is a plain Markdown file in its own directory. No installer is included.
+3. Save your existing folder outside the active skill directory. Copy only the reviewed folder into your agent's project skill directory if it supports this format. Reload as required by your agent. Run its smoke test in a new session.
+4. If the test fails, remove the new copy and restore the backup. To uninstall, remove only the folder you installed. Removing a skill does not unsubscribe you from the feed.

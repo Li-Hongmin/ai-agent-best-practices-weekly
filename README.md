@@ -2,7 +2,16 @@
 
 A living field guide for people who delegate work to AI agents and still have to answer for the result.
 
+**[Read the field guide](GUIDE.md)** · **[Subscribe by skill](SUBSCRIBE.md)**
+
 **Start here:** [Try the three-row test](weekly/2026-W51.md) · [Get the review skill](skills/check-file-transform/SKILL.md) · [Subscribe to releases](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom)
+
+## Choose a task
+
+- [Turn a vague request into a testable brief](skills/brief-task/SKILL.md)
+- [Check a file transformation](skills/check-file-transform/SKILL.md)
+- [Audit a claim against its source](skills/audit-claim/SKILL.md)
+- [Resume interrupted work without repeating it](skills/resume-work/SKILL.md)
 
 ## What to try today
 
@@ -20,7 +29,7 @@ Copy this into a fresh review session:
 
 ## Subscribe to the skills
 
-Choose **Watch → Custom → Releases** on GitHub or add the [release feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) to your feed reader. Each release lists the skills that changed. Notifications never change your agent's configuration.
+[Import all four feeds or follow one skill](SUBSCRIBE.md). For tagged editions, choose **Watch → Custom → Releases** on GitHub or add the [release feed](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) to your feed reader. Each release lists the skills that changed. Notifications never change your agent's configuration.
 
 1. Open [check-file-transform](skills/check-file-transform/SKILL.md). To try it without installing anything, paste the instructions below the metadata into a new chat with the fictional example from Issue 01.
 2. If your agent supports `SKILL.md`, copy the reviewed `check-file-transform` folder into its project skills directory. Keep your previous version outside that directory.
