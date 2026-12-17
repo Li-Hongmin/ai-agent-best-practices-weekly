@@ -582,6 +582,8 @@ Four weeks, November 20 to December 17, 2026. The 116 excerpts include the four 
 
 ### Did two research agents independently agree?
 
+[Run the two-reader exercise](../handbook/independent-evidence.md)
+
 **Ethan Mollick** [@emollick · 2026-11-20](https://x.com/emollick/status/2123631539942801732)[81]
 
 > Early fascinating work on how an AI science community would work.
