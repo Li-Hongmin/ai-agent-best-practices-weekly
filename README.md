@@ -1,8 +1,12 @@
 # AI Agent Best Practices Weekly
 
-What changed at the frontier of agent practice, what the evidence supports, and how to test it yourself.
+## Recent voices · December 18, 2026
 
-## Frontier · December 18, 2026
+[![Lauren Tan, Boris Cherny and Simon Willison: three recent remarks on agent work](weekly/voices-2026-W51.png)](weekly/voices-2026-W51.md)
+
+**[Read the remarks in context and open the original posts](weekly/voices-2026-W51.md)** · December 9–16
+
+## Related fieldwork
 
 **[Who reviewed what? Evidence in an agent swarm](frontier/verification.md)**
 
