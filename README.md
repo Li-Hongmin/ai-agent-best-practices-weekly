@@ -2,9 +2,11 @@
 
 ## Recent voices · December 18, 2026
 
-[![Lauren Tan, Boris Cherny and Simon Willison: three recent remarks on agent work](weekly/voices-2026-W51.png)](weekly/voices-2026-W51.md)
+[![Thariq, Lauren Tan and Boris Cherny: what should happen first?](weekly/spec-or-sketch.png)](weekly/spec-or-sketch.md)
 
-**[Read the remarks in context and open the original posts](weekly/voices-2026-W51.md)** · December 9–16
+**[Thariq and Lauren Tan disagree about the first draft](weekly/spec-or-sketch.md)** · December 13–17. Plus Boris Cherny on “Tech Credit” and the risk of waiting for a better model.
+
+[Try the decision skill](skills/spec-or-sketch/SKILL.md) · [Follow its changes](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/spec-or-sketch/SKILL.md.atom) · [Earlier voices: Tan, Cherny and Willison](weekly/voices-2026-W51.md)
 
 ## Related fieldwork
 
@@ -36,7 +38,7 @@ The handbook gives current advice. The weekly notes explain what prompted it, wi
 
 ## For agents
 
-[Short protocols](skills/) · [Subscribe by skill](SUBSCRIBE.md) · [Download all four](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.3.0/weekly-skills-v0.3.0.zip)
+[Short protocols](skills/) · [Subscribe by skill](SUBSCRIBE.md) · [Skill releases](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases)
 
 Each protocol specifies inputs, decision rules, when to stop and what to return. Subscriptions notify you of changes without installing them.
 

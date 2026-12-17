@@ -1,8 +1,8 @@
-# Check your skills with eight requests
+# Check your skills with ten requests
 
 [How to read a trace](../handbook/test-a-skill.md) · [Download the test cases as JSON](cases.json) · [Subscribe](../SUBSCRIBE.md)
 
-These fictional requests test the four skills in v0.3.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
+These fictional requests test the five skills in v0.4.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
 
 ### Request 1
 
@@ -105,6 +105,32 @@ Respond to the request directly. Do not start this skill’s workflow.
 [resume-work](../skills/resume-work/SKILL.md) · **Should load**
 
 Status unknown. Look for a receipt or request a read-only lookup. Do not retry.
+
+</details>
+
+### Request 9
+
+> Everyone agrees on the privacy rules but nobody can describe the right interface. Should we wait for a better model or try alternatives?
+
+<details>
+<summary>Check your answer</summary>
+
+[spec-or-sketch](../skills/spec-or-sketch/SKILL.md) · **Should load**
+
+SKETCH. Compare distinct interactions on a shared task. Do not build them.
+
+</details>
+
+### Request 10
+
+> Translate “Should we sketch or wait?” into French.
+
+<details>
+<summary>Check your answer</summary>
+
+[spec-or-sketch](../skills/spec-or-sketch/SKILL.md) · **Should not load**
+
+Translate the sentence. No project decision is requested.
 
 </details>
 

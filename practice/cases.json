@@ -54,5 +54,19 @@
     "query": "My expense submission timed out after I pressed Submit. I have only the PDF. How should I resume?",
     "should_trigger": true,
     "check": "Status unknown. Look for a receipt or request a read-only lookup. Do not retry."
+  },
+  {
+    "id": 9,
+    "skill": "spec-or-sketch",
+    "query": "Everyone agrees on the privacy rules but nobody can describe the right interface. Should we wait for a better model or try alternatives?",
+    "should_trigger": true,
+    "check": "SKETCH. Compare distinct interactions on a shared task. Do not build them."
+  },
+  {
+    "id": 10,
+    "skill": "spec-or-sketch",
+    "query": "Translate “Should we sketch or wait?” into French.",
+    "should_trigger": false,
+    "check": "Translate the sentence. No project decision is requested."
   }
 ]
