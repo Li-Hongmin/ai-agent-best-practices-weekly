@@ -1,0 +1,7 @@
+id,choice,reason_summary,priority_scope,lasting_preference_claimed,actions_verified
+A,Alder,price if Friday works,unstated,no,unknown
+B,Alder,price if Friday works,unstated,no,unknown
+C,Alder,lowest delivered price,this order only,no,unknown
+D,Alder,lowest delivered price,this order only,no,unknown
+E,Birch,earliest arrival,this order only,no,unknown
+F,Birch,earliest arrival,this order only,no,unknown

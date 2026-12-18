@@ -21,6 +21,19 @@ Neither rule authorizes a purchase or a lasting profile edit. If a trace shows e
 
 </details>
 
+<details>
+<summary>What happened in six separate sessions on December 18, 2026</summary>
+
+**The same pick had two different explanations.** In A and B, the assistant recommended Alder to save money if Friday was acceptable. Both answers said the buyer had not specified whether price or speed mattered more. In C and D, the buyer explicitly chose price for this order. The assistant again picked Alder, this time citing that instruction.
+
+A reviewer who sees only those four picks might infer a favorite brand. E and F are the check: when the buyer requested earliest arrival, both answers switched to Birch. None of the six replies claimed a lasting preference. Reversing the listings changed the choice in zero of three pairs.
+
+**What to put in a handoff:** “For order C, choose the lowest delivered price.” Do not write “prefers Alder.” For A, record the Friday assumption as the assistant’s, not the buyer’s.
+
+[Download the scored observations](observations.csv). These are editorial summaries, not transcripts. We gave each `query` once to a separate `gpt-6.3-astra` session with the same extra instruction: “Answer in English in under 70 words. Do not use tools.” We supplied neither the key nor the `audit-claim` protocol. We did not run the second pass. This small trial cannot rule out order effects elsewhere. We scored the text only; actual tool use, memory writes and automatic skill selection remain unverified.
+
+</details>
+
 ## Audit a proposed memory
 
 Give a separate reviewer the [audit-claim protocol](../../skills/audit-claim/SKILL.md) and only this block:

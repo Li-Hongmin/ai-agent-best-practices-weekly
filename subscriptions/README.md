@@ -12,7 +12,7 @@ Choose one pair. Use the v0.8.3 links below to download its OPML for notificatio
 
 [Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/research.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/research-v0.8.3.zip)
 
-[Try the offline export quiz and CSV exercise](../practice/parking-test/README.md) · [Try the two-reader exercise](../handbook/independent-evidence.md) · [Follow audit-claim revisions](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
+[Try the offline export quiz and CSV exercise](../practice/parking-test/README.md) · [Check a shopping preference against six trial replies](../practice/preference-order/README.md) · [Try the two-reader exercise](../handbook/independent-evidence.md) · [Follow audit-claim revisions](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
 
 Open `practice/parking-test/parking-test.html` in the extracted research ZIP. The lab uses fictional snapshots. No installation required.
 
