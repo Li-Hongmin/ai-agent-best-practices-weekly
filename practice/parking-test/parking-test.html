@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Which export can I send? | Parking test</title>
+<style>
+body{margin:auto;padding:1.25rem;max-width:42rem;background:#f7f5ed;color:#142d36;font:1.08rem/1.55 system-ui}
+small,caption{font-weight:750;color:#06635b;letter-spacing:.05em}
+h1{line-height:1.1;margin:.55em 0}section{display:flex;gap:1em;flex-wrap:wrap}
+table{flex:1 1 15rem;background:white;border-collapse:collapse;text-align:center}
+th,td{border-bottom:1px solid #bccdc8;padding:.35em}caption{padding:.4em}
+button{font:inherit;cursor:pointer;padding:.55em .85em;margin:.25em .2em .25em 0;border-radius:.4em;border:1px solid #126359;color:#124e48;background:white}
+button:hover,button[aria-pressed=true]{background:#114d49;color:white}
+output{display:block;border-left:.25em solid #b45723;padding:.7em;background:#fff;margin:1em 0}
+</style>
+<main><small>AI AGENT BEST PRACTICES WEEKLY · OFFLINE LAB</small>
+<h1>Which export can I send?</h1>
+<p>Change only <b>K7’s page to 9</b>. Keep every other cell and the row order. All three previews show the correct edit. Inspect what each export actually contains.</p>
+<noscript>Open this file in a browser with JavaScript enabled or use the CSV exercise in the book.</noscript>
+<div id="tabs" aria-label="Inspect an export" role="group"></div>
+<section id="compare" aria-live="polite"></section>
+<p id="ask"></p><div id="actions"></div>
+<output id="note" aria-live="polite"></output>
+<button id="reset">Start over</button>
+<p>Fictional snapshots only. No uploads, storage or live edits. In your own app, reopen the saved file before you undo.</p></main>
+<script>
+const snapshots = ["claim,source,page\nK7,S2,4\nK8,S2,4", "claim,source,page\nK7,S2,9\nK8,S2,9", "claim,source,page\nK7,S2,9\nK8,S2,4", "claim,source,page\nK7,S2,4\nK8,S2,4", "claim,source,page\nK7,S2,4\nK8,S2,4"];
+const byId = id => document.getElementById(id);
+function button(parent,label,action){
+  const b=document.createElement('button'); b.textContent=label;
+  b.onclick=action; byId(parent).append(b); return b;
+}
+function table(title,index){
+  const t=document.createElement('table'); t.createCaption().textContent=title;
+  snapshots[index].split('\n').forEach((line,i)=>{
+    const row=t.insertRow();
+    for(const value of line.split(',')){
+      const cell=document.createElement(i?'td':'th'); cell.textContent=value; row.append(cell);
+    }
+  });
+  return t;
+}
+function show(i){
+  const undo=i===4, name=['','A','B','C','Undo'][i];
+  byId('compare').replaceChildren(table('Original',0),table(undo?'After undo':'Export '+name,i));
+  byId('ask').textContent=undo?'Does this prove the edit was saved before undo?':'Would you send export '+name+'?';
+  byId('actions').replaceChildren();
+  byId('note').textContent=undo?'Assume the intermediate file is missing.':'Decide, then check your reasoning.';
+  for(const yes of [true,false]) button('actions',yes?'Yes':'No',()=>{
+    const why=['','Row 2, column 3 changed too. Check the neighboring claim.','Only row 1, column 3 changed. Both records kept their source.','Row 1, column 3 still shows the original page.','An unchanged file looks exactly like a successful undo. Reopen the intermediate export to tell them apart.'][i];
+    byId('note').textContent=(yes===(i===2)?'Correct. ':'Look again. ')+why;
+  });
+  [...byId('tabs').children].forEach((b,n)=>b.setAttribute('aria-pressed',String(n+1===i)));
+}
+['Export A','Export B','Export C','Undo'].forEach((label,i)=>button('tabs',label,()=>show(i+1)));
+byId('reset').onclick=()=>show(1); show(1);
+</script></html>

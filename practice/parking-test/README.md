@@ -2,6 +2,10 @@
 
 **Check the row you did not edit.** Two claims cite the same page. Correcting one must leave the other alone. This fictional exercise applies [xQc’s parking test](../../weekly/xqc.md) to reports. It is our example, not his workflow.
 
+## Try it without Python or an agent
+
+Open [parking-test.html](parking-test.html) on GitHub, choose **Download raw file**, then open the saved file in your browser. Select each export and answer Yes or No. Finish with Undo. The file contains the five fictional snapshots below and works offline. It does not edit or export your files.
+
 ## Make the call before opening the key
 
 Open [before.csv](before.csv). Change only the page for claim K7 to 9. Keep the header, order and all other cells exactly as supplied. Compare [A](A.csv), [B](B.csv) and [C](C.csv) as alternative exports of that edit. Which would you accept? Now compare [undo](undo.csv) to the original. Can that last comparison tell you whether the edit worked?

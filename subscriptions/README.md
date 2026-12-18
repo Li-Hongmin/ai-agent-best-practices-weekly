@@ -10,7 +10,7 @@ Choose one pair. Use the v0.8.1 links below to download its OPML for notificatio
 
 [Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/research.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/research-v0.8.1.zip)
 
-[Check an export after edit and undo (online)](../practice/parking-test/README.md) · [Try the two-reader exercise](../handbook/independent-evidence.md) · [Follow audit-claim revisions](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
+[Try the offline export quiz and CSV exercise](../practice/parking-test/README.md) · [Try the two-reader exercise](../handbook/independent-evidence.md) · [Follow audit-claim revisions](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
 
 The research ZIP now includes the [shared-source check](../skills/audit-claim/SKILL.md). Already subscribed? Keep your feeds. Download the new ZIP only if you want the revised files.
 

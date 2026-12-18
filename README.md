@@ -2,7 +2,7 @@
 
 [Find a problem: 29 practical checks](handbook/README.md) · [Choose a two-skill pack](subscriptions/README.md) · Research, engineering, operations or planning. Try the exercises before installing anything.
 
-**[xQc: give the agent a parking test](weekly/xqc.md)** · Four habits from a live build, with a voice prompt for reviewing a report.
+**[xQc: give the agent a parking test](weekly/xqc.md)** · Four habits from a live build. [Try the offline export quiz](practice/parking-test/README.md#try-it-without-python-or-an-agent).
 
 **[Lauren Tan: which problem are we naming?](weekly/reframe.md)** · When to ask one question and when to draft the rule.
 
