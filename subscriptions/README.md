@@ -50,6 +50,8 @@ Reject the substitution. Catching every defect does not excuse every false alarm
 
 [Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/operations.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/operations-v0.8.1.zip)
 
+[Try the overnight budget exercise online](../handbook/overnight-budget.md) before resuming a long task.
+
 **Recover interrupted work.** A draft for Alder has a Birch prefix. The send request timed out and there is no receipt.
 
 > Hold the draft. Ask for a read-only status check and compare the prefix with both fictional client rules.

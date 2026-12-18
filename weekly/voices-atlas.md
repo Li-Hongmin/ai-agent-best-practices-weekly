@@ -374,6 +374,8 @@ Four weeks, November 20 to December 17, 2026. The 116 excerpts include the four 
 
 ### What should survive an overnight run?
 
+[Try the restart test](../handbook/overnight-budget.md)
+
 **Jason Liu** [@jxnlco · 2026-12-11](https://x.com/jxnlco/status/2131467472536781021)[49]
 
 > Persistent mode is my favorite part of GPT-6.3 Astra.

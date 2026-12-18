@@ -8,6 +8,8 @@
 
 **[116 posts and replies, 29 decisions](weekly/voices-atlas.md)** · [Browse 54 accounts](weekly/voices-index.md) · [This week only](weekly/voices-atlas.md#this-week)
 
+**[The job restarted. Did its budget restart too?](handbook/overnight-budget.md)** · Jason Liu on limits, plus a local restart test.
+
 **[Two agents agree. How many observations do you have?](handbook/independent-evidence.md)** · Try separate evidence packets before opening the answer key.
 
 **[Did the model improve, or did the setup change?](handbook/model-or-tools.md)** · [Download the comparison worksheet](practice/model-or-tools.csv)
