@@ -126,7 +126,7 @@ Move a fictional recurring event and one exception without linking accounts. Do 
 
 Reverse the order of two fictional choices. If the preference flips, ask for an explicit instruction before saving it.
 
-[Case 24 · Ethan Mollick](../weekly/voices-atlas.md#case-24)
+[Case 24 · Ethan Mollick](../weekly/voices-atlas.md#case-24) · [Try the order swap](../practice/preference-order/README.md)
 
 ## Evidence and handoff
 

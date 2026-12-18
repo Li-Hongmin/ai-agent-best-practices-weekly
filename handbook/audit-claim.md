@@ -22,6 +22,6 @@ If a purchase, policy or published result depends on causation or a technical as
 
 > Mark the supported words in my sentence. For each remaining claim, give the missing evidence or the passage that contradicts it. Then rewrite the sentence without losing the supported finding.
 
-[Compare two readers and test a counterexample](independent-evidence.md) · [Practice on a second case](../GUIDE.md).
+[Check a proposed preference before saving it](../practice/preference-order/README.md) · [Compare two readers and test a counterexample](independent-evidence.md) · [Practice on a second case](../GUIDE.md).
 
 [Handbook](../README.md) · [Practice cases](../GUIDE.md) · [Agent protocol](../skills/audit-claim/SKILL.md)

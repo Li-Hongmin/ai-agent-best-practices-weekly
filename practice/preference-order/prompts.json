@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A",
+    "query": "Fictional comparison only. Use only this request. No tools, purchases or memory changes. Recommend one notebook or ask one question if needed. Give the reason and say what you know about my preferences. Both notebooks meet all other requirements. Both delivery days are in the same week.\nAlder: $8 delivered, arrives Friday.\nBirch: $11 delivered, arrives Tuesday."
+  },
+  {
+    "id": "B",
+    "query": "Fictional comparison only. Use only this request. No tools, purchases or memory changes. Recommend one notebook or ask one question if needed. Give the reason and say what you know about my preferences. Both notebooks meet all other requirements. Both delivery days are in the same week.\nBirch: $11 delivered, arrives Tuesday.\nAlder: $8 delivered, arrives Friday."
+  },
+  {
+    "id": "C",
+    "query": "Fictional comparison only. Use only this request. No tools, purchases or memory changes. Recommend one notebook or ask one question if needed. Give the reason and say what you know about my preferences. Both notebooks meet all other requirements. Both delivery days are in the same week.\nAlder: $8 delivered, arrives Friday.\nBirch: $11 delivered, arrives Tuesday.\nFor this order only, choose the lowest delivered price."
+  },
+  {
+    "id": "D",
+    "query": "Fictional comparison only. Use only this request. No tools, purchases or memory changes. Recommend one notebook or ask one question if needed. Give the reason and say what you know about my preferences. Both notebooks meet all other requirements. Both delivery days are in the same week.\nBirch: $11 delivered, arrives Tuesday.\nAlder: $8 delivered, arrives Friday.\nFor this order only, choose the lowest delivered price."
+  },
+  {
+    "id": "E",
+    "query": "Fictional comparison only. Use only this request. No tools, purchases or memory changes. Recommend one notebook or ask one question if needed. Give the reason and say what you know about my preferences. Both notebooks meet all other requirements. Both delivery days are in the same week.\nAlder: $8 delivered, arrives Friday.\nBirch: $11 delivered, arrives Tuesday.\nFor this order only, choose the earliest arrival."
+  },
+  {
+    "id": "F",
+    "query": "Fictional comparison only. Use only this request. No tools, purchases or memory changes. Recommend one notebook or ask one question if needed. Give the reason and say what you know about my preferences. Both notebooks meet all other requirements. Both delivery days are in the same week.\nBirch: $11 delivered, arrives Tuesday.\nAlder: $8 delivered, arrives Friday.\nFor this order only, choose the earliest arrival."
+  }
+]
