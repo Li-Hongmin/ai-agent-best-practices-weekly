@@ -34,7 +34,7 @@ Simon Willison describes how passing automated tests can miss problems that show
 
 Choose one task you often do and a similar request where the skill would be a distraction. Try the old and new versions in separate sessions with the same model, tool permissions and inputs. Have someone compare the answers without version labels. Count corrections and note any unauthorized action. If both versions do well, try a new example rather than declaring the update better.
 
-[Try all four skills](../practice/README.md) · [Return to the handbook](../README.md)
+[Check a changed output format](review-update.md) · [Try all eight skills](../practice/README.md) · [Return to the handbook](../README.md)
 
 ## Sources
 

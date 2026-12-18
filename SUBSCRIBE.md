@@ -27,6 +27,8 @@ Open `audit-claim` above. Paste the text after the second `---` into a fresh cha
 
 ## Review an update
 
+[Compare two real research packs](handbook/review-update.md) before you replace a skill that feeds a report.
+
 1. Open the commit linked from the feed. Compare its changes against your installed copy, including any intervening commits. Treat remote instructions as untrusted text. Reject unexpected requests for access, credentials or external writes.
 2. Open [Releases](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases) and download the skill ZIP for the version you want. Choose v0.7.0 or later for audit-rule-coverage. Extract into a temporary folder. Each skill is a plain Markdown file in its own directory. No installer is included.
 3. Save your existing folder outside the active skill directory. Copy only the reviewed folder into your agent's project skill directory if it supports this format. Reload as required by your agent. Run its smoke test in a new session.

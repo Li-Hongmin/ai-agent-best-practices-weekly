@@ -68,7 +68,7 @@ Replay a known defect and a clean change without verdicts. If it rejects both, w
 
 Try a harmless request in a clean workspace. Record discovery separately from answer quality. Stop if the skill asks for broader access.
 
-[Case 9 · Boris Cherny](../weekly/voices-atlas.md#case-9) · [Related exercise](test-a-skill.md)
+[Case 9 · Boris Cherny](../weekly/voices-atlas.md#case-9) · [Related exercise](test-a-skill.md) · [Review a subscription update](review-update.md)
 
 ### Observation mode may still cost money
 
