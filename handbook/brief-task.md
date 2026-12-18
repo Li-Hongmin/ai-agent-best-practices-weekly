@@ -16,6 +16,8 @@ If you want one invitation per person, say: “Keep both names at the same addre
 
 If the agent repeats a question you already answered, ask it to restate the agreed rule and apply it to one example. Correct the example before letting it process the whole list. If it asks for access to your entire address book to format a sample, decline. A few made-up rows will do.
 
+[Try two dashboard briefs](../weekly/reframe.md): one needs a decision, the other already contains it.
+
 ## How do I know the brief is good enough?
 
 Give it to someone who hasn’t seen the conversation. Can they tell whether to keep both names and whether they may send the invitations? If so, start with a preview. [Check the result](check-file-transform.md) before using it.

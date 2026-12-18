@@ -2,6 +2,8 @@
 
 [Find a problem: 29 practical checks](handbook/README.md) · [Choose a two-skill pack](subscriptions/README.md) · Research, engineering, operations or planning. Try the exercises before installing anything.
 
+**[Lauren Tan: which problem are we naming?](weekly/reframe.md)** · When to ask one question and when to draft the rule.
+
 ## Four-week special · November 20 to December 17, 2026
 
 [![Four excerpts from this week](weekly/voices-atlas.png)](weekly/voices-atlas.md)
