@@ -612,6 +612,8 @@ Four weeks, November 20 to December 17, 2026. The 116 excerpts include the four 
 
 ### Where did the saved time go?
 
+[Work through the review-time example](../handbook/review-time.md)
+
 **Ethan Mollick** [@emollick · 2026-11-24](https://x.com/emollick/status/2125098776025080203)[85]
 
 > A secret third point that is not in the paper is that even the most advanced use cases that companies are …
@@ -795,6 +797,8 @@ Four weeks, November 20 to December 17, 2026. The 116 excerpts include the four 
 ## Case 29
 
 ### What counts as productivity?
+
+[Work through the review-time example](../handbook/review-time.md)
 
 **Ethan Mollick** [@emollick · 2026-12-15](https://x.com/emollick/status/2132866483365835141)[113]
 

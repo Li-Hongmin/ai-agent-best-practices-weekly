@@ -182,7 +182,7 @@ Time a cold paste and a typed request to first useful output. Do not use a warm 
 
 Log draft, queue and correction time separately. If the review queue dominates, test smaller batches before buying more generation.
 
-[Case 22 · Ethan Mollick](../weekly/voices-atlas.md#case-22)
+[Case 22 · Ethan Mollick](../weekly/voices-atlas.md#case-22) · [Review-time worksheet](review-time.md)
 
 ### The benchmark fits only on an idle machine
 
@@ -200,4 +200,4 @@ Run each model with and without the same protocol. If a pairing is unavailable, 
 
 Compare accepted tasks per reviewer hour for similar work. Check reopened tickets before calling it a productivity gain.
 
-[Case 29 · Ethan Mollick](../weekly/voices-atlas.md#case-29)
+[Case 29 · Ethan Mollick](../weekly/voices-atlas.md#case-29) · [Review-time worksheet](review-time.md)

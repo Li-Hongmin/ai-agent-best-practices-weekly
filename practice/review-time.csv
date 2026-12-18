@@ -1,0 +1,9 @@
+workflow,task,draft_min,queue_min,review_min,correction_min,reopened_7d
+baseline,T1,18,4,8,2,0
+baseline,T2,20,5,10,3,0
+baseline,T3,22,6,12,4,0
+baseline,T4,20,5,10,3,0
+assisted,T1,4,14,10,4,0
+assisted,T2,5,15,12,5,0
+assisted,T3,6,16,14,6,1
+assisted,T4,5,15,12,5,0
