@@ -18,6 +18,8 @@ If a deadline is close, two receipts appear, or you can’t check the account, a
 
 A second draft in a new file is usually easy to discard. Keep both until you’ve compared them. The question is whether the first attempt could have changed something outside the draft.
 
+[Try a handoff with a genuine receipt for the wrong revision](../weekly/receipt-map.md).
+
 ## Before the next submission
 
 > Prepare the report and stop before submitting. After I authorize submission, record the confirmation number. If no confirmation comes back, report the uncertainty and do not retry.

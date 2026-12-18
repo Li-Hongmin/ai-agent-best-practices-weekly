@@ -2,6 +2,8 @@
 
 [Find a problem: 29 practical checks](handbook/README.md) · [Choose a two-skill pack](subscriptions/README.md) · Research, engineering, operations or planning. Try the exercises before installing anything.
 
+**[The receipt is real. Is it for this submission?](weekly/receipt-map.md)** · Check the revision before retrying.
+
 **[xQc: give the agent a parking test](weekly/xqc.md)** · Four habits from a live build. [Try the offline export quiz](practice/parking-test/README.md#try-it-without-python-or-an-agent).
 
 **[Lauren Tan: which problem are we naming?](weekly/reframe.md)** · [Ask or count? Try the offline quiz](practice/clarification/README.md#offline-quiz).

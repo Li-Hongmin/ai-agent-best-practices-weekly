@@ -197,6 +197,8 @@
 
 ## Lauren Tan (@poteto)
 
+- 2026-11-29–30 · [Dependency maps and a wrong-revision receipt](receipt-map.md) · GitHub supplement, outside the post count.
+
 - 2026-11-20 · [When can a rule leave the prompt?](voices-atlas.md#case-3) · [Original](https://x.com/poteto/status/2123898792487576021)
 - 2026-11-30 · [When do extra agents help?](voices-atlas.md#case-6) · [Original](https://x.com/poteto/status/2127525487660683349)
 - 2026-12-02 · [When can a rule leave the prompt?](voices-atlas.md#case-3) · [Original](https://x.com/poteto/status/2128170764520260001)
