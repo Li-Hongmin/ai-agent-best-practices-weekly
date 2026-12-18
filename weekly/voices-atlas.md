@@ -1,6 +1,6 @@
 # How people work with agents: 29 decisions
 
-[Home](../README.md) · [Find a person](voices-index.md) · [Skills and subscriptions](../SUBSCRIBE.md)
+[Home](../README.md) · [Find a problem](../handbook/README.md) · [Find a person](voices-index.md) · [Skills and subscriptions](../SUBSCRIBE.md)
 
 ![Tan, Omar, Marsh and Cherny in the week of December 14](voices-atlas.png)
 

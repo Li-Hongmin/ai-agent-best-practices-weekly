@@ -1,6 +1,6 @@
 # Pick a pair of skills
 
-[Home](../README.md) · [Single feeds and rollback](../SUBSCRIBE.md) · [Download a release](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases)
+[Home](../README.md) · [Find a problem](../handbook/README.md) · [Single feeds and rollback](../SUBSCRIBE.md) · [Download a release](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases)
 
 Choose one pair. Use the v0.8.1 links below to download its OPML for notifications or its ZIP for offline practice. You do not need both. If you already follow all eight skills, skip the import. Each pair follows the same two individual feeds, not a separate newsletter.
 

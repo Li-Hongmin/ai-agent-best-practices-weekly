@@ -1,6 +1,6 @@
 # AI Agent Best Practices Weekly
 
-[Choose a two-skill pack](subscriptions/README.md) · Research, engineering, operations or planning. Try the exercises before installing anything.
+[Find a problem: 29 practical checks](handbook/README.md) · [Choose a two-skill pack](subscriptions/README.md) · Research, engineering, operations or planning. Try the exercises before installing anything.
 
 ## Four-week special · November 20 to December 17, 2026
 
