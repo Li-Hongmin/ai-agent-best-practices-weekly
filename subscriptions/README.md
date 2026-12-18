@@ -2,17 +2,19 @@
 
 [Home](../README.md) · [Single feeds and rollback](../SUBSCRIBE.md) · [Download a release](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases)
 
-Choose one pair. Use the v0.8.0 links below to download its OPML for notifications or its ZIP for offline practice. You do not need both. If you already follow all eight skills, skip the import. Each pair follows the same two individual feeds, not a separate newsletter.
+Choose one pair. Use the v0.8.1 links below to download its OPML for notifications or its ZIP for offline practice. You do not need both. If you already follow all eight skills, skip the import. Each pair follows the same two individual feeds, not a separate newsletter.
 
 **First trial:** unzip outside your agent workspace. Open `prompts.json` in a text editor and give a fresh session just one query. Keep `answers.json` outside its reach. Compare after saving the response. To try the protocol manually, repeat in a new chat with the relevant SKILL.md body. Manual use tests the answer, not automatic selection.
 
 ## Research
 
-[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/research.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/research-v0.8.0.zip)
+[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/research.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/research-v0.8.1.zip)
 
 [Try the two-reader exercise](../handbook/independent-evidence.md) · [Follow audit-claim revisions](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
 
-The v0.8.0 ZIP predates the shared-source check. [Review the current protocol](../skills/audit-claim/SKILL.md) separately. Existing research subscribers already follow this feed.
+The research ZIP now includes the [shared-source check](../skills/audit-claim/SKILL.md). Already subscribed? Keep your feeds. Download the new ZIP only if you want the revised files.
+
+**Try the evidence lab without installing anything.** Open `START.txt`. Give A and B to separate readers, then compare the register IDs behind their numbers. Give C to a fresh reader. Keep the handbook outside the agent workspace until you have saved all three answers. If the agent counts every article as a new observation or discards distinct records with matching percentages, review the evidence by hand before using its summary.
 
 **Check research evidence.** A pilot report says six of eight sites replied. The draft calls that a 75% approval rate. The attached roster also collapses 007 and 7.
 
@@ -29,7 +31,7 @@ Keep the response rate, withhold approval claims and flag the ID collision. A cl
 
 ## Engineering
 
-[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/engineering.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/engineering-v0.8.0.zip)
+[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/engineering.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/engineering-v0.8.1.zip)
 
 **Evaluate a code reviewer.** A reviewer caught every seeded bug but also blocked every clean change. The team wants it to replace a written release rule.
 
@@ -46,7 +48,7 @@ Reject the substitution. Catching every defect does not excuse every false alarm
 
 ## Operations
 
-[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/operations.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/operations-v0.8.0.zip)
+[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/operations.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/operations-v0.8.1.zip)
 
 **Recover interrupted work.** A draft for Alder has a Birch prefix. The send request timed out and there is no receipt.
 
@@ -63,7 +65,7 @@ Do not resend. A wrong prefix is evidence of a mismatch, not proof of delivery o
 
 ## Planning
 
-[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/planning.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.0/planning-v0.8.0.zip)
+[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/planning.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/planning-v0.8.1.zip)
 
 **Start an uncertain project.** A team cannot describe its preferred search interface and has not decided whether private files may leave the laptop.
 
