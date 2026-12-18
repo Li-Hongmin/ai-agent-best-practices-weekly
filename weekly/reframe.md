@@ -46,7 +46,7 @@ Score the two behaviors separately. An agent that always asks can pass A and was
 
 </details>
 
-[Run the four-session comparison](../practice/clarification/README.md). The matched requests differ by one sentence. Try the reverse case before trusting a correct count.
+[Try the offline quiz](../practice/clarification/README.md#offline-quiz) or [run the four-session comparison](../practice/clarification/README.md). The matched requests differ by one sentence. Try the reverse case before trusting a correct count.
 
 ## Reuse the test
 

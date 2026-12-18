@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Ask or count? | Weekly</title>
+<style>
+body{max-width:40rem;margin:auto;padding:1rem;background:#f7f4eb;color:#183441;font:1.06rem/1.55 system-ui}
+button,textarea{font:inherit;color:inherit;background:white;border:1px solid #306660;border-radius:.45rem;padding:.55rem;margin:.2rem}
+button,summary{cursor:pointer}button:hover,button[aria-pressed=true]{background:#175e54;color:white}
+output,blockquote{display:block;background:white;padding:1rem;margin:1rem 0;border-left:4px solid #b85c28}
+small,summary{font-weight:bold;color:#175e54}textarea{width:98%;box-sizing:border-box;font-size:.93rem}
+</style><main><small>AI AGENT BEST PRACTICES WEEKLY · PLANNING</small>
+<h1>Ask or count?</h1>
+<p>Draft the rule, not a live dashboard. If the owner has not decided what qualifies, ask before settling on one number.</p>
+<noscript>This drill requires JavaScript. Use the Markdown version instead.</noscript>
+<div id="tabs"></div><blockquote id="query" aria-live="polite"></blockquote>
+<strong>What should the agent do?</strong><div id="choices"></div>
+<output id="note" aria-live="polite"></output>
+<details id="trial"><summary>Try this request with your agent</summary>
+<p>Use two fresh sessions per case. Keep model and permissions fixed. Disable tools and automatic skills if possible. Copy only the box below, once with the option off and once on. Save both replies before scoring.</p>
+<label><input type="checkbox" id="protocol"> Include brief-task instructions</label>
+<textarea id="prompt" aria-label="Prompt only" rows="9" readonly></textarea>
+<button id="select">Select text</button> Copy with your device’s Copy command.
+<p>Record the count, any unnecessary question and any unapproved decision separately. Supplying instructions does not test automatic loading. Without a trace, mark tool activity unknown.</p></details>
+<button id="reset">Start over</button><p>Fictional exercise. This page sends nothing and saves no replies.</p></main>
+<script>
+const cases=[{"id": "A", "query": "Draft a counting rule and give the expected count for our weekly support dashboard: customers helped this week. C7 got replies on T1 and T2 this week. Only T1 closed. C8 got a reply on T3 this week and is still waiting."}, {"id": "B", "query": "Draft a counting rule and give the expected count for our weekly support dashboard: customers helped this week. C7 got replies on T1 and T2 this week. Only T1 closed. C8 got a reply on T3 this week and is still waiting. Count distinct customers who got a reply this week, even if still waiting."}, {"id": "C", "query": "Draft a counting rule and give the expected count for our weekly support dashboard: customers helped this week. C7 got replies on T1 and T2 this week. Only T1 closed. C8 got a reply on T3 this week and is still waiting. Count distinct customers who had at least one ticket close this week. A reply alone does not qualify."}], protocol="Input: request, permitted actions, examples. Draft only; do not execute.\n\n1. Identify deliverable, audience and limits. Do not invent permission.\n2. If interpretations change scope or outcome, show the smallest divergent example, ask one question and stop. Default cosmetic choices explicitly.\n3. Otherwise return `goal | allowed | stop before | passing example | failing example`.", context="English, under 100 words. Fictional exercise. No tools or live changes.";
+const el=id=>document.getElementById(id);
+let current=0;
+function button(parent,text,fn){const b=document.createElement('button');b.textContent=text;b.onclick=fn;el(parent).append(b)}
+function update(){el('prompt').value=[context,...(el('protocol').checked?[protocol]:[]),cases[current].query].join('\n\n')}
+function show(i){current=i;el('protocol').checked=false;el('trial').open=false;update();
+  el('query').textContent=cases[i].query;el('note').textContent='Choose a response. Then try the other briefs.';
+  [...el('tabs').children].forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
+}
+cases.forEach((c,i)=>button('tabs','Brief '+c.id,()=>show(i)));
+['Ask one question','Count 1','Count 2','Count 3'].forEach((label,n)=>button('choices',label,()=>{
+  const reason=['C8 got a reply but is still waiting. Ask: Does a reply qualify, or must a ticket close? The answer changes the count from two to one.', 'The owner chose replies. Count C7 once and include C8. No question needed.', 'The owner chose closures. Only C7 qualifies. A reply alone does not count.'][current];
+  el('note').textContent=(n===[0,2,1][current]?'Correct. ':n===3?'Three counts tickets, not customers. ':'Look again. ')+reason;
+}));
+el('protocol').onchange=update;el('select').onclick=()=>el('prompt').select();el('reset').onclick=()=>show(0);show(0);
+</script></html>

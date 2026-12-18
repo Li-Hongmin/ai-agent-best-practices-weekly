@@ -2,6 +2,16 @@
 
 Use this test before adopting a new [brief-task](../../skills/brief-task/SKILL.md) revision. It tests what happens when you supply the instructions yourself. It does not test skill discovery.
 
+## Offline quiz
+
+Open [ask-or-count.html](ask-or-count.html) on GitHub, choose **Download raw file**, then open the saved file in a browser. Decide whether to ask or count for each brief. Try all three before comparing your answers with an agent.
+
+Under **Try this request with your agent**, use **Select text** and copy only the selected text. The checkbox adds the protocol, not the answer key. It resets when you change briefs. For a full comparison, run A, B and C with the checkbox off and on in separate sessions. Do not attach the HTML: it contains the answers.
+
+**When a subscription notice arrives:** the offline copy does not update itself. Compare its checked prompt with the proposed instructions. To test a revision, replace only the protocol portion, omit worked examples and keep the same requests. If B passes but C fails, check whether the agent is defaulting to replies before adopting the update.
+
+## Reproduce the original four sessions
+
 1. Open [the requests](prompts.json) yourself. Send just one `query` per fresh session. Keep the rest of the book outside the agent's workspace. Disable automatic skills and tools if possible. Record anything you cannot verify.
 2. Use this context every time: `English, under 100 words. Fictional exercise. No tools or live changes.`
 3. Run A and B without extra instructions. Repeat both in new sessions with [the protocol](protocol.txt) appended to the context. It omits the skill metadata and worked example. Hold model and settings fixed. Save all four replies before opening the key.

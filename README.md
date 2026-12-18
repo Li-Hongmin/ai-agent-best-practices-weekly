@@ -4,7 +4,7 @@
 
 **[xQc: give the agent a parking test](weekly/xqc.md)** · Four habits from a live build. [Try the offline export quiz](practice/parking-test/README.md#try-it-without-python-or-an-agent).
 
-**[Lauren Tan: which problem are we naming?](weekly/reframe.md)** · When to ask one question and when to draft the rule.
+**[Lauren Tan: which problem are we naming?](weekly/reframe.md)** · [Ask or count? Try the offline quiz](practice/clarification/README.md#offline-quiz).
 
 ## Four-week special · November 20 to December 17, 2026
 
