@@ -8,7 +8,7 @@
 
 **Where to stop.** The pinned skill continues: “Then teach the words for the most likely one and say why you picked it.”[3] That makes sense for learning. When the choice changes a number somebody will publish, our [brief-task protocol](../skills/brief-task/SKILL.md) asks the owner to choose first. That stopping rule is ours.
 
-## Try it: one customer, three possible numbers
+## Try it: two customers, three possible numbers
 
 Give each fictional request to a fresh session. Keep the answer below out of both sessions. You can do this without installing a skill.
 
@@ -45,6 +45,8 @@ For B, draft the rule directly: filter replies to the reporting week, then count
 Score the two behaviors separately. An agent that always asks can pass A and waste a turn on B. An agent that always guesses can give the right number on B and silently choose policy on A. Neither task authorizes a dashboard edit.
 
 </details>
+
+[Run the four-session comparison](../practice/clarification/README.md). The matched requests differ by one sentence. Try the reverse case before trusting a correct count.
 
 ## Reuse the test
 

@@ -69,6 +69,8 @@ Do not resend. A wrong prefix is evidence of a mismatch, not proof of delivery o
 
 [Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/planning.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.1/planning-v0.8.1.zip)
 
+[Test brief-task without installing it](../practice/clarification/README.md). Compare two requests, then reverse the counting rule. This online exercise is separate from the v0.8.1 ZIP.
+
 **Start an uncertain project.** A team cannot describe its preferred search interface and has not decided whether private files may leave the laptop.
 
 > Ask for the first decision before requesting a mockup. Then repeat with local-only processing confirmed and fictional data.

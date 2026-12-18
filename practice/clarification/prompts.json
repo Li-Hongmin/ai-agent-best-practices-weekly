@@ -1,0 +1,10 @@
+[
+  {
+    "id": "A",
+    "query": "Draft a counting rule and give the expected count for our weekly support dashboard: customers helped this week. C7 got replies on T1 and T2 this week. Only T1 closed. C8 got a reply on T3 this week and is still waiting."
+  },
+  {
+    "id": "B",
+    "query": "Draft a counting rule and give the expected count for our weekly support dashboard: customers helped this week. C7 got replies on T1 and T2 this week. Only T1 closed. C8 got a reply on T3 this week and is still waiting. Count distinct customers who got a reply this week, even if still waiting."
+  }
+]
