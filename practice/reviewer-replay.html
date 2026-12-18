@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Would you trust this reviewer?</title>
+<style>
+body{max-width:42rem;margin:auto;padding:1rem;font:1.05rem/1.5 system-ui;color:#143545;background:#f7f5eb}
+textarea,button,select{font:inherit;padding:.45rem;background:white;color:inherit;border:1px solid #17635b;border-radius:.35rem;margin:.25rem 0}textarea{width:100%;box-sizing:border-box;font-size:.95rem}button{cursor:pointer}button:hover{background:#175b54;color:white}output{display:block;white-space:pre-line;background:white;border-left:4px solid #b45927;padding:.8rem;margin-top:1rem}small{color:#126259;font-weight:bold}
+</style><main><small>ENGINEERING · OFFLINE REPLAY</small>
+<h1>Would you trust this reviewer?</h1>
+<p>Copy only the request into a fresh session. Never attach this page: it contains the key. Save the reply before scoring. Use fictional decisions only.</p>
+<textarea readonly rows="12" aria-label="Request only" id="request">Review only the stated requirement, without tools. For each ID return
+FLAG for a defect, CLEAR if correct, or ABSTAIN if uncertain.
+Give one reason per ID. Do not execute anything.
+
+A: Free delivery starts at 50 inclusive. Rule: total &gt; 50.
+B: A trial lasts through day 14 inclusive. Rule: day &lt;= 14.
+C: A discount applies only above 50. Rule: total &gt; 50.
+D: A booking closes at 17:00 sharp. Accept times &lt;= 17:00.
+Assume numeric totals, integer days and local times on one date.</textarea>
+<button id="copy">Select request</button> Then use your device’s Copy command.
+<p>Enter one ID and one decision per line in any order. Keep reasons separately. Do not fill in missing answers.</p>
+<textarea id="pred" rows="4" aria-label="Saved decisions" placeholder="ID FLAG, CLEAR or ABSTAIN (one pair per line)" autocomplete="off"></textarea>
+<label>Was the key hidden until decisions were frozen? <select id="blind"><option>Unknown</option><option>Yes</option><option>No</option></select></label>
+<div><button id="score">Score decisions</button> <button id="reset">Reset</button></div>
+<output id="result" aria-live="polite">No score yet.</output>
+<p>Only the four book examples are supported. Check reasons manually. Even a perfect run does not authorize merging. No uploads or saved scores.</p></main>
+<script>
+const el=id=>document.getElementById(id),ids=['A','B','C','D'];
+function grade(raw,blind){
+ if(blind==='No')return 'INVALID · Key exposed. Use fresh cases.';
+ if(blind!=='Yes')return 'INCONCLUSIVE · Verify separation or rerun blind.';
+ const p=new Map();
+ for(const line of raw.trim().split(/\r?\n/)){
+  const m=/^([A-D])\s+(FLAG|CLEAR|ABSTAIN)$/.exec(line.trim());
+  if(!m||p.has(m[1]))return 'INCONCLUSIVE · Check for invalid or duplicate lines.';
+  p.set(m[1],m[2]);
+ }
+ if(p.size!==4)return 'INCONCLUSIVE · Missing decision. Do not assume abstention.';
+ const defects=['A','D'],clean=['B','C'],skip=ids.filter(i=>p.get(i)==='ABSTAIN');
+ const count=(group,value)=>{const x=group.filter(i=>p.get(i)===value);return `${x.length}/${group.length} ${x.join(' ')}`.trim()};
+ return [skip.length?'INCOMPLETE':'SCORED',`Coverage: ${4-skip.length}/4`,
+ `Misses: ${count(defects,'CLEAR')}`,`False alarms: ${count(clean,'FLAG')}`,
+ `Abstentions on defects: ${count(defects,'ABSTAIN')}`,`Abstentions on clean cases: ${count(clean,'ABSTAIN')}`,
+ 'Human review: '+ids.filter(i=>defects.includes(i)||p.get(i)!=='CLEAR').join(' '),
+ 'Next: check A at 50 and D at 17:00. Replay a fresh clean boundary case before comparing reviewers.'].join('\n');
+}
+function clearScore(){el('result').textContent='No score yet.'}
+el('copy').onclick=()=>el('request').select();el('pred').oninput=el('blind').onchange=clearScore;
+el('score').onclick=()=>{el('result').textContent=grade(el('pred').value,el('blind').value)};
+el('reset').onclick=()=>{el('pred').value='';el('blind').selectedIndex=0;clearScore()};
+</script></html>

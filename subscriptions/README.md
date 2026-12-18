@@ -35,6 +35,8 @@ Keep the response rate, withhold approval claims and flag the ID collision. A cl
 
 [Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/engineering.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/engineering-v0.8.3.zip)
 
+[Score four saved reviewer decisions offline](../handbook/reviewer-replay.md#score-a-saved-reply-offline). Download the HTML separately from the v0.8.3 ZIP.
+
 **Evaluate a code reviewer.** A reviewer caught every seeded bug but also blocked every clean change. The team wants it to replace a written release rule.
 
 > Score the clean cases separately. Ask which delivery routes actually block violations.

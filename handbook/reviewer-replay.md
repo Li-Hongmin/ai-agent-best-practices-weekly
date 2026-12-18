@@ -4,6 +4,14 @@
 
 **Keep merge permissions off.** First check whether the reviewer catches a defect without blocking a similar safe change. A reviewer that flags everything catches every defect. It also wastes time on every clean change.
 
+## Score a saved reply offline
+
+Open [reviewer-replay.html](../practice/reviewer-replay.html), choose **Download raw file**, and open the saved file in a browser. Select and copy only the request. Never attach the HTML to the reviewer: it contains the answer key.
+
+Save the review first. Enter one ID and decision per line, such as `B ABSTAIN`. Keep the reasons for manual review. If the reviewer skipped an ID, leave it out: a missing prediction is not a deliberate abstention. The tool scores only the four fictional cases below. It relies on your disclosure about key exposure.
+
+[Subscribe to the scoring protocol](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/reviewer-replay/SKILL.md.atom). This feed tracks the skill, not the HTML. Use [release notices](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) for packaged exercises.
+
 ## Try a blind review without a repository
 
 Copy only this block into a fresh chat. The snippets are fictional. Keep the rest of this page out of that session.

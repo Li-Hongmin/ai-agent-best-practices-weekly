@@ -2,6 +2,8 @@
 
 [How to read a trace](../handbook/test-a-skill.md) · [Prompts only](prompts.json) · [Answer key](cases.json) · [Subscribe](../SUBSCRIBE.md)
 
+[Separate exercise: score a reviewer offline](../handbook/reviewer-replay.md#score-a-saved-reply-offline) · Four fictional changes, no repository required.
+
 These fictional requests test the eight skills in v0.7.0. They are exercises, not measured results. Use a fresh session for each prompt, with no live accounts or external writes. Paste only the numbered request, not the answer key. Run the prompts in any order. Record what the trace shows before opening the answer.
 
 ### Request 1
