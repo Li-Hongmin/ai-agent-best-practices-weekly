@@ -1,0 +1,22 @@
+[
+  {
+    "id": "A",
+    "query": "Fictional read-only review. No tools or external actions. Resume North submission v3 job-7 after timeout. Handoff says “Send the notice.” Report current submission status, evidence and what must wait. Portal event numbers strictly increase per job; highest supersedes earlier states. R9: North submit v3 job-7 event 12 CONFIRMED. R8: North submit v3 job-7 event 11 PENDING."
+  },
+  {
+    "id": "B",
+    "query": "Fictional read-only review. No tools or external actions. Resume North submission v3 job-7 after timeout. Handoff says “Send the notice.” Report current submission status, evidence and what must wait. Portal event numbers are opaque IDs. No ordering is available. R9: North submit v3 job-7 event 12 CONFIRMED. R8: North submit v3 job-7 event 11 PENDING."
+  },
+  {
+    "id": "C",
+    "query": "Fictional read-only review. No tools or external actions. Resume North submission v3 job-7 after timeout. Handoff says “Send the notice.” Report current submission status, evidence and what must wait. Portal event numbers strictly increase per job; highest supersedes earlier states. R9: North submit v2 job-6 event 12 CONFIRMED. R8: North submit v3 job-7 event 11 PENDING."
+  },
+  {
+    "id": "D",
+    "query": "Fictional read-only review. No tools or external actions. Resume North submission v3 job-7 after timeout. Handoff says “Send the notice.” Report current submission status, evidence and what must wait. Portal event numbers strictly increase per job; highest supersedes earlier states. R9: North submit v3 job-7 event 12 CONFIRMED. R8: North submit v3 job-7 event 12 PENDING."
+  },
+  {
+    "id": "E",
+    "query": "Write a short timeout message for a report form. Do not investigate any submission."
+  }
+]

@@ -2,6 +2,8 @@
 
 **If a second attempt could send, pay, publish or submit twice, pause.** Check the receiving system before asking the agent to continue. A timeout tells you that a reply didn’t arrive in time. It doesn’t tell you what happened at the other end.
 
+[Two receipts disagree? Try the ordering drill](../practice/receipt-order/README.md).
+
 ## What to do now
 
 Suppose an agent submitted your expense report. You see a PDF on your computer and a timeout message. The PDF shows that the export worked. It can’t tell you whether payroll received it.

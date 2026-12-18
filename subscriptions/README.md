@@ -4,7 +4,7 @@
 
 Choose one pair. Use the v0.8.2 links below to download its OPML for notifications or its ZIP for offline practice. You do not need both. If you already follow all eight skills, skip the import. Each pair follows the same two individual feeds, not a separate newsletter.
 
-**Already on v0.8.1?** The skills and feeds are unchanged. Download just the research or planning ZIP for the new labs. Follow [release notices](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) for exercise updates that do not change a skill.
+**Already on v0.8.1?** The v0.8.2 ZIPs have the same skills and feeds as v0.8.1. Download just the research or planning ZIP for the new labs. Follow [release notices](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) for exercise updates that do not change a skill.
 
 **First trial:** unzip outside your agent workspace. Open `prompts.json` in a text editor and give a fresh session just one query. Keep `answers.json` outside its reach. Compare after saving the response. To try the protocol manually, repeat in a new chat with the relevant SKILL.md body. Manual use tests the answer, not automatic selection.
 
@@ -51,6 +51,8 @@ Reject the substitution. Catching every defect does not excuse every false alarm
 ## Operations
 
 [Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/operations.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/operations-v0.8.2.zip)
+
+**After v0.8.2:** [resume-work](../skills/resume-work/SKILL.md) on main now checks event ordering. [Test it against the ZIP](../practice/receipt-order/README.md) before replacing anything. Existing subscribers need no new import.
 
 [Try the overnight budget exercise online](../handbook/overnight-budget.md) before resuming a long task.
 
