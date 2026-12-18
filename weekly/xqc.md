@@ -32,7 +32,7 @@ Stop after the preview. Tell me what still needs testing in the real app.
 
 If the preview fails, try one short correction: “I changed only the page. The citation now points to S9. Keep S2 and show the same sequence again.” Do not add workers to resolve an unclear requirement.
 
-[Choose a sketch or a probe](spec-or-sketch.md) · [Subscribe to spec-or-sketch](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/spec-or-sketch/SKILL.md.atom) · [Planning pack](../subscriptions/README.md#planning)
+[Try the CSV parking test](../practice/parking-test/README.md) · [Choose a sketch or a probe](spec-or-sketch.md) · [Subscribe to spec-or-sketch](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/spec-or-sketch/SKILL.md.atom) · [Planning pack](../subscriptions/README.md#planning)
 
 **Source limits.** The links point to caption segments in one edited upload. We checked the quoted text against the timestamped transcript, not the audio. Chat and other voices appear in the captions. The headings, safeguards and report exercise are our interpretation, not xQc’s published rules. This footage does not establish a worker count or a speed advantage.[1]
 
