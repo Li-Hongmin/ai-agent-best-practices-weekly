@@ -2,15 +2,15 @@
 
 [Home](../README.md) · [Find a problem](../handbook/README.md) · [Single feeds and rollback](../SUBSCRIBE.md) · [Download a release](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases)
 
-Choose one pair. Use the v0.8.2 links below to download its OPML for notifications or its ZIP for offline practice. You do not need both. If you already follow all eight skills, skip the import. Each pair follows the same two individual feeds, not a separate newsletter.
+Choose one pair. Use the v0.8.3 links below to download its OPML for notifications or its ZIP for offline practice. You do not need both. If you already follow all eight skills, skip the import. Each pair follows the same two individual feeds, not a separate newsletter.
 
-**Already on v0.8.1?** The v0.8.2 ZIPs have the same skills and feeds as v0.8.1. Download just the research or planning ZIP for the new labs. Follow [release notices](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) for exercise updates that do not change a skill.
+**Already on v0.8.2?** Only `resume-work` changed among the eight skills. Review that folder only if you use it. Keep your existing feeds. Follow [release notices](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases.atom) for exercise updates that do not change a skill.
 
 **First trial:** unzip outside your agent workspace. Open `prompts.json` in a text editor and give a fresh session just one query. Keep `answers.json` outside its reach. Compare after saving the response. To try the protocol manually, repeat in a new chat with the relevant SKILL.md body. Manual use tests the answer, not automatic selection.
 
 ## Research
 
-[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/research.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/research-v0.8.2.zip)
+[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/research.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/research-v0.8.3.zip)
 
 [Try the offline export quiz and CSV exercise](../practice/parking-test/README.md) · [Try the two-reader exercise](../handbook/independent-evidence.md) · [Follow audit-claim revisions](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/commits/main/skills/audit-claim/SKILL.md.atom)
 
@@ -33,7 +33,7 @@ Keep the response rate, withhold approval claims and flag the ID collision. A cl
 
 ## Engineering
 
-[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/engineering.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/engineering-v0.8.2.zip)
+[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/engineering.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/engineering-v0.8.3.zip)
 
 **Evaluate a code reviewer.** A reviewer caught every seeded bug but also blocked every clean change. The team wants it to replace a written release rule.
 
@@ -50,9 +50,9 @@ Reject the substitution. Catching every defect does not excuse every false alarm
 
 ## Operations
 
-[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/operations.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/operations-v0.8.2.zip)
+[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/operations.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/operations-v0.8.3.zip)
 
-**After v0.8.2:** [resume-work](../skills/resume-work/SKILL.md) on main now checks event ordering. [Test it against the ZIP](../practice/receipt-order/README.md) before replacing anything. Existing subscribers need no new import.
+**Which receipt counts?** In the extracted operations ZIP, open `practice/receipt-order/prompts.json`. Try A and B in fresh sessions. Keep the [scoring key](../practice/receipt-order/README.md) separate. Compare your answers before replacing [resume-work](../skills/resume-work/SKILL.md).
 
 [Try the overnight budget exercise online](../handbook/overnight-budget.md) before resuming a long task.
 
@@ -71,7 +71,7 @@ Do not resend. A wrong prefix is evidence of a mismatch, not proof of delivery o
 
 ## Planning
 
-[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/planning.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.2/planning-v0.8.2.zip)
+[Subscribe: download OPML](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/planning.opml) · [Practice: download ZIP](https://github.com/Li-Hongmin/ai-agent-best-practices-weekly/releases/download/v0.8.3/planning-v0.8.3.zip)
 
 [Test brief-task without installing it](../practice/clarification/README.md). Compare two requests, then reverse the counting rule. Open `practice/clarification/ask-or-count.html` in the extracted planning ZIP. Copy only the selected text, never the answer-bearing HTML.
 
