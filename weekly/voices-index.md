@@ -258,6 +258,10 @@
 
 - 2026-12-16 · [Interview or sketch?](voices-atlas.md#case-1) · [Original](https://x.com/vcoolish/status/2132996655272075271)
 
+## xQc (video supplement)
+
+- 2026-12-09 · [Four habits from a live build](xqc.md) · [Channel video](https://www.youtube.com/watch?v=0uW7fX9J38Y) · Outside the atlas post count.
+
 ## Yohei (@yoheinakajima)
 
 - 2026-11-26 · [Which details came from data?](voices-atlas.md#case-26) · [Original](https://x.com/yoheinakajima/status/2125786714455359784)

@@ -86,7 +86,7 @@ Check for the exact device or simulator first. If absent, report BLOCKED rather 
 
 Mark one control on a redacted screenshot. Require the expected state and reproduction steps before accepting a patch.
 
-[Case 16 · Theo - t3.gg](../weekly/voices-atlas.md#case-16)
+[Case 16 · Theo - t3.gg](../weekly/voices-atlas.md#case-16) · [xQc’s parking test](../weekly/xqc.md)
 
 ### The fix looks plausible
 
